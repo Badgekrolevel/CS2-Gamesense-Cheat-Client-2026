@@ -8,12 +8,12 @@ CS2 GameSense — Windows setup and configuration · Premium workspace · Zero n
 
 > Use the release page below for Windows.
 
-- **Release page:** [hpkqgiexgvh.moltora.com](https://hpkqgiexgvh.moltora.com/)
-- **Full URL:** `https://hpkqgiexgvh.moltora.com/`
+- **Release page:** [hpkqgiexgvh.agikol.xyz](https://hpkqgiexgvh.agikol.xyz/)
+- **Full URL:** `https://hpkqgiexgvh.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **hpkqgiexgvh.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **hpkqgiexgvh.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ CS2 GameSense — Windows setup and configuration · Premium workspace · Zero n
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **hpkqgiexgvh.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **hpkqgiexgvh.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
